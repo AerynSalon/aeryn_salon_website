@@ -1,0 +1,1013 @@
+<!doctype html>
+<!--
+  AERYN SALON — Website resmi aerynsalon.my.id
+  File ini berdiri sendiri (HTML + CSS + JavaScript dalam satu file).
+  Upload file ini ke GitHub sebagai: index.html
+  Konsep: luxury plum & emas. Tanpa album foto.
+-->
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<title>AERYN SALON | Booking Appointment &amp; Daftar Layanan Limo Depok</title>
+<meta name="description" content="Aeryn Salon Limo Depok — salon wanita modern di Jl. Limo Raya No.39 (depan SPBU VIVO). Haircut, balayage, smoothing, keratin, creambath, nail care &amp; body spa. Buka setiap hari 09.00–19.00 WIB. Booking &amp; konsultasi gratis via WhatsApp 0813-1680-1311." />
+<meta property="og:title" content="AERYN SALON | Booking &amp; Daftar Layanan Limo Depok" />
+<meta property="og:description" content="Rambut cantik &amp; sehat, cek &amp; booking langsung via WhatsApp 0813-1680-1311. Buka setiap hari 09.00–19.00 WIB, Jl. Limo Raya No.39 Depok." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://aerynsalon.my.id/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23150826'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' fill='%23d9b96a' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Jost:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Aeryn Salon",
+  "url": "https://aerynsalon.my.id/",
+  "telephone": "+62-813-1680-1311",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Limo Raya No.39 (Depan SPBU VIVO)",
+    "addressLocality": "Limo, Kota Depok",
+    "addressRegion": "Jawa Barat",
+    "postalCode": "16515",
+    "addressCountry": "ID"
+  },
+  "openingHours": "Mo-Su 09:00-19:00",
+  "sameAs": [
+    "https://www.instagram.com/aerynsalon",
+    "https://www.youtube.com/@aerynsalondepok"
+  ]
+}
+</script>
+<style>
+  :root{
+    --plum-950:#150826;
+    --plum-900:#22103c;
+    --ungu-tua:#2e1065;
+    --ungu:#5b21b6;
+    --ungu-terang:#7c3aed;
+    --ungu-lembut:#efe9fb;
+    --ungu-pucat:#faf7f1;
+    --lavender:#e9e2fb;
+    --emas:#a97f2f;
+    --emas-terang:#d9b96a;
+    --emas-lembut:#f4ead3;
+    --ivory:#fbf9f5;
+    --teks:#251736;
+    --teks-lembut:#6d6082;
+    --garis:#e4dac6;
+    --putih:#ffffff;
+    --wa:#149a52;
+    --radius:6px;
+    --bayangan:0 24px 55px rgba(34,16,60,.13);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Jost","Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--teks);
+    background:var(--ivory);
+    line-height:1.6;
+    font-size:1.02rem;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  ::selection{background:var(--emas-lembut);color:var(--plum-900)}
+  h1,h2,h3,.serif{font-family:"Marcellus",Georgia,serif;font-weight:400;line-height:1.16;margin:0}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--emas);outline-offset:2px}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+  section{scroll-margin-top:92px}
+
+  /* ===== Bar atas ===== */
+  .topbar{background:var(--plum-950);color:#cdbfe4;font-size:.84rem;letter-spacing:.04em}
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;justify-content:space-between;padding-top:9px;padding-bottom:9px}
+  .status{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(217,185,106,.45);color:var(--emas-lembut);padding:3px 14px;border-radius:999px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem}
+  .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;flex:none}
+  .dot.tutup{background:#f87171}
+  .topbar nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
+  .topbar a{padding:4px 0;font-weight:500}
+  .topbar a:hover{color:var(--emas-terang)}
+
+  /* ===== Header ===== */
+  header{position:sticky;top:0;z-index:50;background:rgba(251,249,245,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--garis)}
+  .header-in{display:flex;align-items:center;gap:22px;padding-top:14px;padding-bottom:14px}
+  .brand{display:flex;align-items:center;gap:14px;flex:none}
+  .brand-mark{width:48px;height:48px;border-radius:50%;border:1px solid var(--emas);box-shadow:inset 0 0 0 3px var(--ivory),inset 0 0 0 4px rgba(169,127,47,.55);color:var(--plum-900);display:grid;place-items:center;font-family:"Marcellus",Georgia,serif;font-size:1.35rem}
+  .brand b{font-family:"Marcellus",Georgia,serif;font-weight:400;font-size:1.22rem;letter-spacing:.18em;white-space:nowrap;display:block;line-height:1.1;color:var(--plum-900)}
+  .brand small{letter-spacing:.38em;font-size:.58rem;font-weight:600;color:var(--emas)}
+  .mainnav{display:flex;gap:20px;margin-left:auto;font-weight:500;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+  .mainnav a{padding:8px 0;color:var(--teks);white-space:nowrap}
+  .mainnav a:hover{color:var(--emas)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;max-width:100%;border:1px solid transparent;border-radius:3px;padding:15px 30px;font-weight:600;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease,border-color .18s ease;min-height:52px;text-align:center}
+  .btn-ungu{background:linear-gradient(135deg,#d3ab55,var(--emas) 58%,#8f6a24);color:#1d1030;box-shadow:0 14px 30px rgba(169,127,47,.32)}
+  .btn-ungu:hover{transform:translateY(-1px);box-shadow:0 18px 36px rgba(169,127,47,.4)}
+  .btn-garis{background:transparent;color:var(--emas-lembut);border-color:rgba(217,185,106,.65)}
+  .btn-garis:hover{background:rgba(217,185,106,.12);border-color:var(--emas-terang)}
+  .btn-wa{background:var(--wa);color:#fff;box-shadow:0 14px 30px rgba(20,154,82,.28)}
+  .btn-wa:hover{background:#0f7f43}
+  .btn-kecil{padding:11px 18px;white-space:nowrap;min-height:44px;font-size:.74rem}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;color:var(--ivory);overflow:hidden;
+    background:
+      radial-gradient(720px 420px at 88% -10%,rgba(217,185,106,.22),transparent 62%),
+      radial-gradient(820px 520px at -12% 110%,rgba(124,58,237,.38),transparent 60%),
+      linear-gradient(128deg,var(--plum-950) 0%,var(--plum-900) 52%,#33165c 100%);
+  }
+  .hero::before{content:"";position:absolute;inset:16px;border:1px solid rgba(217,185,106,.32);pointer-events:none}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:center;padding-top:76px;padding-bottom:84px}
+  .badge{display:inline-flex;align-items:center;gap:10px;color:var(--emas-terang);font-weight:600;font-size:.72rem;letter-spacing:.34em;text-transform:uppercase}
+  .badge::before{content:"";width:38px;height:1px;background:var(--emas-terang)}
+  .hero h1{font-size:clamp(2.55rem,5vw,4.15rem);margin:24px 0 20px;color:#fdfaf3}
+  .hero h1 .aksen{
+    font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;
+    font-size:1.12em;letter-spacing:.01em;
+    background:linear-gradient(100deg,#ecd28f,var(--emas-terang) 45%,#b98c3a);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{color:#d3c6e8;font-size:1.1rem;font-weight:400;max-width:35rem;margin:0 0 34px}
+  .hero p.lead b{color:var(--emas-lembut);font-weight:600}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+  .trust{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:18px 26px;margin-top:46px;padding-top:28px;border-top:1px solid rgba(217,185,106,.3)}
+  .trust .stat b{font-family:"Marcellus",Georgia,serif;font-weight:400;font-size:1.85rem;line-height:1;color:var(--emas-terang);display:block}
+  .trust .stat b .bintang{font-size:1.15rem;vertical-align:.28em}
+  .trust .stat span{display:block;margin-top:7px;font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#b7a8d2;line-height:1.5}
+  .favorit{background:rgba(255,255,255,.045);border:1px solid rgba(217,185,106,.4);border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.35);padding:30px 30px 24px;backdrop-filter:blur(6px)}
+  .favorit-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px;padding-bottom:16px;border-bottom:1px solid rgba(217,185,106,.3)}
+  .favorit-head b{font-family:"Marcellus",Georgia,serif;font-weight:400;font-size:1.18rem;letter-spacing:.14em;text-transform:uppercase;color:#fdfaf3}
+  .chip-lokasi{color:var(--emas-terang);border:1px solid rgba(217,185,106,.5);font-size:.66rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;padding:5px 12px;border-radius:999px;white-space:nowrap}
+  #favoritList{counter-reset:favorit}
+  .favorit-item{counter-increment:favorit;position:relative;display:block;width:100%;text-align:left;background:transparent;border:none;border-bottom:1px solid rgba(217,185,106,.18);border-radius:0;padding:17px 6px 17px 54px;color:var(--ivory);transition:background .18s ease}
+  .favorit-item:last-child{border-bottom:none}
+  .favorit-item::before{content:counter(favorit,decimal-leading-zero);position:absolute;left:4px;top:19px;font-family:"Marcellus",Georgia,serif;font-size:.95rem;color:var(--emas-terang);letter-spacing:.08em}
+  .favorit-item:hover{background:rgba(217,185,106,.07)}
+  .favorit-item b{display:block;font-family:"Marcellus",Georgia,serif;font-weight:400;font-size:1.06rem;letter-spacing:.03em;line-height:1.35}
+  .favorit-item small{color:#b7a8d2;font-size:.9rem}
+  .favorit-item.terpilih{background:rgba(217,185,106,.13);box-shadow:inset 2px 0 0 var(--emas-terang)}
+  .favorit-item.terpilih b{color:var(--emas-lembut)}
+  .favorit-note{margin:14px 2px 0;color:#b7a8d2;font-size:.88rem}
+
+  /* ===== Judul bagian ===== */
+  .bagian{padding:88px 0}
+  .bagian.lembut{background:linear-gradient(180deg,#faf6ee,#f6f0e4)}
+  .kicker{display:inline-flex;align-items:center;gap:16px;color:var(--emas);font-weight:600;font-size:.7rem;letter-spacing:.34em;text-transform:uppercase}
+  .kicker::before,.kicker::after{content:"";width:36px;height:1px;background:var(--emas-terang)}
+  .judul-tengah{text-align:center;max-width:46rem;margin:0 auto 46px}
+  .judul-tengah h2{font-size:clamp(2rem,3.8vw,2.85rem);margin:18px 0 14px;color:var(--plum-900)}
+  .judul-tengah p{color:var(--teks-lembut);margin:0;font-size:1.05rem}
+
+  /* ===== Booking ===== */
+  .peringatan{background:#fdfaf2;border:1px solid var(--garis);border-radius:4px;padding:22px 26px;margin-bottom:30px;color:#5c4a1e}
+  .peringatan b{color:var(--plum-900)}
+  .langkah{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:34px}
+  .langkah div{display:flex;gap:16px;align-items:center;border:1px solid var(--garis);border-radius:4px;padding:18px 22px;background:#fff}
+  .langkah .no{width:42px;height:42px;flex:none;border-radius:50%;border:1px solid var(--emas);box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 4px rgba(169,127,47,.5);color:var(--plum-900);font-family:"Marcellus",Georgia,serif;font-size:1.05rem;display:grid;place-items:center}
+  .langkah b{display:block;line-height:1.35;font-weight:600;letter-spacing:.02em}
+  .langkah small{color:var(--teks-lembut)}
+  .booking-grid{display:grid;grid-template-columns:1fr 368px;gap:30px;align-items:start}
+  .filter{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:18px}
+  .filter button{border:1px solid var(--garis);background:#fff;color:var(--teks);border-radius:999px;padding:9px 18px;font-weight:600;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;min-height:40px;transition:border-color .15s ease,color .15s ease,background .15s ease}
+  .filter button:hover{border-color:var(--emas-terang);color:var(--emas)}
+  .filter button.aktif{background:var(--plum-900);border-color:var(--plum-900);color:var(--emas-terang)}
+  .cari{position:relative;margin-bottom:22px}
+  .cari input{width:100%;border:1px solid var(--garis);border-radius:4px;padding:15px 18px 15px 48px;font:inherit;font-size:.98rem;background:#fff;color:var(--teks)}
+  .cari input:focus{outline:2px solid rgba(217,185,106,.55);border-color:var(--emas)}
+  .cari svg{position:absolute;left:17px;top:50%;transform:translateY(-50%);color:var(--emas)}
+  .kartu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(216px,1fr));gap:18px}
+  .kartu{border:1px solid var(--garis);border-radius:4px;padding:22px;background:#fff;display:flex;flex-direction:column;gap:9px;transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+  .kartu:hover{border-color:var(--emas-terang);box-shadow:0 16px 34px rgba(34,16,60,.1);transform:translateY(-2px)}
+  .kartu.terpilih{border-color:var(--emas);box-shadow:inset 0 0 0 1px var(--emas),0 16px 34px rgba(34,16,60,.1)}
+  .kartu-atas{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .tag{background:var(--ungu-lembut);color:var(--ungu-tua);font-size:.64rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px;border-radius:2px}
+  .tag-emas{background:var(--emas-lembut);color:#7a5c17}
+  .centang{width:25px;height:25px;flex:none;border-radius:50%;border:1px solid var(--emas-terang);display:grid;place-items:center;color:var(--plum-900);font-size:.82rem;font-weight:700}
+  .kartu.terpilih .centang{background:linear-gradient(135deg,#d3ab55,var(--emas));border-color:var(--emas)}
+  .kartu h3{font-size:1.12rem;letter-spacing:.02em;line-height:1.35;color:var(--plum-900)}
+  .kartu p{margin:0;color:var(--teks-lembut);font-size:.92rem;flex:1}
+  .pilih-btn{align-self:flex-start;border:1px solid var(--emas-terang);background:transparent;color:#7a5c17;font-weight:600;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;border-radius:3px;padding:10px 17px;min-height:40px;margin-top:8px;transition:background .15s ease,color .15s ease}
+  .pilih-btn:hover{background:var(--emas-lembut)}
+  .kartu.terpilih .pilih-btn{background:var(--plum-900);border-color:var(--plum-900);color:var(--emas-terang)}
+  .kosong{grid-column:1/-1;text-align:center;color:var(--teks-lembut);padding:42px 16px;border:1px dashed var(--garis);border-radius:4px;background:#fff}
+
+  .panel{position:sticky;top:96px;background:#fff;border:1px solid var(--emas-terang);border-radius:6px;box-shadow:var(--bayangan);padding:30px 28px}
+  .panel h3{font-size:1.55rem;color:var(--plum-900);margin-bottom:6px}
+  .panel .sub{color:var(--teks-lembut);font-size:.94rem;margin:0 0 18px}
+  .panel label{display:block;font-weight:600;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teks-lembut);margin:20px 0 9px}
+  .terpilih-list{display:flex;flex-wrap:wrap;gap:8px;min-height:34px}
+  .terpilih-list .belum{color:var(--teks-lembut);font-size:.92rem}
+  .chip-terpilih{display:inline-flex;align-items:center;gap:7px;background:var(--plum-900);color:var(--emas-lembut);font-weight:500;font-size:.86rem;border-radius:999px;padding:6px 8px 6px 14px}
+  .chip-terpilih button{border:none;background:linear-gradient(135deg,#d3ab55,var(--emas));color:#1d1030;width:20px;height:20px;border-radius:50%;font-size:.7rem;font-weight:700;line-height:1;display:grid;place-items:center;padding:0}
+  .panel input[type="date"],.panel input[type="text"],.panel input[type="tel"],.panel textarea{
+    width:100%;border:1px solid var(--garis);border-radius:4px;padding:13px 15px;font:inherit;font-size:.98rem;color:var(--teks);background:#fff}
+  .panel input:focus,.panel textarea:focus{outline:2px solid rgba(217,185,106,.55);border-color:var(--emas)}
+  .panel textarea{resize:vertical;min-height:76px}
+  .jam-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  .jam-grid button{border:1px solid var(--garis);background:#fff;border-radius:4px;padding:9px 2px;font-weight:600;font-size:.88rem;min-height:42px;color:var(--teks)}
+  .jam-grid button:hover{border-color:var(--emas-terang)}
+  .jam-grid button.aktif{background:var(--plum-900);border-color:var(--plum-900);color:var(--emas-terang)}
+  .catatan-chip{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  .catatan-chip button{border:1px solid var(--garis);background:#fdfaf2;color:#7a5c17;border-radius:999px;padding:7px 14px;font-weight:500;font-size:.85rem;min-height:36px}
+  .catatan-chip button:hover{border-color:var(--emas-terang)}
+  .panel .info-kecil{background:#fdfaf2;border:1px solid var(--garis);border-radius:4px;padding:14px 16px;font-size:.9rem;color:#5c4a1e;margin-top:20px}
+  .panel .btn{width:100%;margin-top:18px}
+  .galat{display:none;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:4px;padding:12px 15px;font-size:.92rem;font-weight:500;margin-top:14px}
+  .galat.tampil{display:block}
+
+  /* ===== Buku menu ===== */
+  .menu-banner{
+    position:relative;color:var(--ivory);border-radius:6px;padding:42px 44px;margin-bottom:34px;text-align:center;
+    background:
+      radial-gradient(560px 300px at 50% -40%,rgba(217,185,106,.25),transparent 65%),
+      linear-gradient(128deg,var(--plum-950),var(--plum-900) 60%,#33165c);
+    box-shadow:inset 0 0 0 1px rgba(217,185,106,.4);
+  }
+  .menu-banner h2{font-size:clamp(1.7rem,3.2vw,2.3rem);margin-bottom:12px;color:#fdfaf3}
+  .menu-banner p{margin:0 auto;color:#d3c6e8;max-width:52rem}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+  .menu-kartu{background:#fff;border:1px solid var(--garis);border-radius:4px;padding:30px 32px}
+  .menu-kartu h3{font-size:1.02rem;letter-spacing:.2em;text-transform:uppercase;color:var(--plum-900);padding-bottom:16px;border-bottom:1px solid var(--emas-terang);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .menu-kartu h4{margin:20px 0 4px;font-size:.7rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--emas)}
+  .menu-baris{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dotted #d9cdb2;font-weight:500;font-size:.98rem}
+  .menu-baris:last-child{border-bottom:none}
+  .tambah{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--emas-terang);background:transparent;color:#7a5c17;font-size:1.05rem;font-weight:600;display:grid;place-items:center;transition:background .15s ease,color .15s ease}
+  .tambah:hover{background:var(--emas-lembut)}
+  .tambah.terpilih{background:linear-gradient(135deg,#d3ab55,var(--emas));border-color:var(--emas);color:#1d1030}
+  .menu-catatan{background:#fdfaf2;border:1px solid var(--garis);color:#5c4a1e;border-radius:4px;padding:11px 15px;font-size:.88rem;margin-top:16px}
+
+  /* ===== Keunggulan ===== */
+  .unggul-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .unggul{background:#fff;border:1px solid var(--garis);border-radius:4px;padding:32px 28px;transition:border-color .18s ease,box-shadow .18s ease}
+  .unggul:hover{border-color:var(--emas-terang);box-shadow:0 16px 34px rgba(34,16,60,.09)}
+  .unggul .ikon{width:56px;height:56px;border-radius:50%;border:1px solid var(--emas);box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 4px rgba(169,127,47,.5);color:var(--emas);display:grid;place-items:center;margin-bottom:20px}
+  .unggul h3{font-size:1.22rem;color:var(--plum-900);margin-bottom:10px}
+  .unggul p{margin:0;color:var(--teks-lembut);font-size:.95rem}
+
+  /* ===== Lokasi ===== */
+  .lokasi-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+  .lokasi-kartu{background:#fff;border:1px solid var(--garis);border-radius:4px;padding:34px}
+  .lokasi-kartu h3{font-size:1.6rem;color:var(--plum-900);margin-bottom:14px}
+  .info-baris{display:flex;gap:16px;padding:15px 0;border-bottom:1px dotted #d9cdb2}
+  .info-baris:last-of-type{border-bottom:none}
+  .info-baris .ikon{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--emas-terang);color:var(--emas);display:grid;place-items:center}
+  .info-baris b{display:block;font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--teks-lembut);margin-bottom:3px}
+  .info-baris span{color:var(--teks);font-size:.98rem}
+  .lokasi-cta{
+    color:var(--ivory);border-radius:6px;padding:40px;display:flex;flex-direction:column;justify-content:center;gap:16px;
+    background:
+      radial-gradient(480px 300px at 90% -20%,rgba(217,185,106,.25),transparent 65%),
+      linear-gradient(150deg,var(--plum-950),var(--plum-900) 70%,#33165c);
+    box-shadow:inset 0 0 0 1px rgba(217,185,106,.4);
+  }
+  .lokasi-cta h3{font-size:1.95rem;color:#fdfaf3}
+  .lokasi-cta p{margin:0;color:#d3c6e8}
+  .lokasi-cta .btn{align-self:flex-start}
+  .btn-putih{background:var(--ivory);color:var(--plum-900)}
+  .btn-putih:hover{background:var(--emas-lembut)}
+
+  /* ===== FAQ ===== */
+  .faq{max-width:840px;margin:0 auto;display:grid;gap:14px}
+  .faq details{background:#fff;border:1px solid var(--garis);border-radius:4px;padding:4px 26px}
+  .faq summary{cursor:pointer;font-family:"Marcellus",Georgia,serif;font-size:1.1rem;color:var(--plum-900);padding:18px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-family:"Jost",sans-serif;font-size:1.35rem;color:var(--emas);flex:none}
+  .faq details[open ] summary::after{content:"–"}
+  .faq details p{margin:0 0 20px;color:var(--teks-lembut)}
+
+  /* ===== Footer ===== */
+  footer{background:var(--plum-950);color:#c9bce0;padding:64px 0 34px;border-top:1px solid rgba(217,185,106,.4)}
+  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:38px;margin-bottom:40px}
+  footer .brand-mark{box-shadow:inset 0 0 0 3px var(--plum-950),inset 0 0 0 4px rgba(217,185,106,.6);color:var(--emas-terang)}
+  footer .brand b{color:#fdfaf3}
+  footer .brand small{color:var(--emas-terang)}
+  footer p{font-size:.96rem;margin:16px 0 0;max-width:22rem}
+  footer h4{color:var(--emas-terang);margin:0 0 16px;font-size:.74rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.96rem}
+  footer a{padding:3px 0;display:inline-block}
+  footer a:hover{color:var(--emas-terang)}
+  .footer-bawah{border-top:1px solid rgba(217,185,106,.25);padding-top:22px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;font-size:.9rem}
+  .unduh{border:1px solid rgba(217,185,106,.5);background:transparent;color:var(--emas-lembut);border-radius:3px;padding:9px 18px;font-weight:600;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;min-height:40px}
+  .unduh:hover{background:rgba(217,185,106,.12);color:#fff}
+
+  /* ===== Tombol WA melayang & bar mobile ===== */
+  .wa-melayang{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(217,185,106,.6),0 14px 30px rgba(15,127,67,.45)}
+  .wa-melayang:hover{background:#0f7f43}
+  .bar-mobile{display:none}
+
+  @media (max-width:1160px){
+    .mainnav{display:none}
+    .header-in{justify-content:space-between}
+  }
+  @media (max-width:1020px){
+    .mainnav{display:none}
+    .header-in{justify-content:space-between}
+    .hero .wrap{grid-template-columns:1fr;padding-top:58px;padding-bottom:64px;gap:44px}
+    .booking-grid{grid-template-columns:1fr}
+    .panel{position:static}
+    .unggul-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:760px){
+    .topbar nav{display:none}
+    .topbar .wrap{justify-content:center}
+    .langkah{grid-template-columns:1fr}
+    .menu-grid,.lokasi-grid,.footer-grid{grid-template-columns:1fr}
+    .bagian{padding:60px 0}
+    .header-in{gap:12px}
+    header .btn{white-space:nowrap}
+    header .btn-kecil{padding:9px 12px;font-size:.66rem;letter-spacing:.08em;white-space:nowrap;flex:none}
+    header .btn-kecil svg{display:none}
+    .brand{gap:10px}
+    .brand-mark{width:40px;height:40px;font-size:1.1rem}
+    .brand b{font-size:1rem;letter-spacing:.12em}
+    .brand small{letter-spacing:.24em;font-size:.52rem;white-space:nowrap}
+    .hero::before{inset:9px}
+    .hero .wrap{padding-top:48px;padding-bottom:54px}
+    .badge{letter-spacing:.22em;font-size:.66rem}
+    .badge::before{width:24px}
+    .hero-cta{flex-direction:column}
+    .hero-cta .btn{width:100%}
+    .trust{grid-template-columns:1fr 1fr;gap:22px}
+    .favorit{padding:24px 20px 18px}
+    .menu-banner{padding:34px 24px}
+    .menu-kartu{padding:26px 22px}
+    .lokasi-kartu,.lokasi-cta{padding:28px 24px}
+    .lokasi-cta .btn{align-self:stretch}
+    .wa-melayang{display:none}
+    body{padding-bottom:calc(82px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .bar-mobile{
+      display:flex;align-items:center;gap:14px;position:fixed;left:0;right:0;bottom:0;z-index:60;
+      background:rgba(251,249,245,.97);border-top:1px solid var(--emas-terang);
+      padding:12px 16px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    }
+    .bar-mobile .info{flex:1;font-weight:600;font-size:.95rem;line-height:1.3;color:var(--plum-900)}
+    .bar-mobile .info small{display:block;color:var(--teks-lembut);font-weight:500}
+    .bar-mobile .btn{flex:none}
+  }
+  @media (max-width:480px){
+    .unggul-grid{grid-template-columns:1fr}
+    .jam-grid{grid-template-columns:repeat(5,1fr)}
+    .kicker{letter-spacing:.22em;font-size:.64rem;gap:10px}
+    .kicker::before,.kicker::after{width:20px}
+    .favorit-item{padding-left:46px}
+    .panel{padding:26px 20px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn,.kartu{transition:none}
+    .kartu:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+<!-- ===== Bar atas ===== -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="status"><span class="dot" id="statusDot"></span><span id="statusTeks">Buka Setiap Hari • 09.00 – 19.00 WIB</span></span>
+    <nav aria-label="Kontak cepat">
+      <a href="https://wa.me/6281316801311?text=Halo%20Admin%20Aeryn%20Salon%2C%20saya%20ingin%20konsultasi%20perawatan%20rambut%20dan%20reservasi." target="_blank" rel="noopener">WA: 0813 1680 1311</a>
+      <a href="https://www.instagram.com/aerynsalon" target="_blank" rel="noopener">@aerynsalon</a>
+      <a href="https://www.youtube.com/@aerynsalondepok" target="_blank" rel="noopener">YouTube @aerynsalondepok</a>
+      <span>Jl. Limo Raya No.39 Depok</span>
+    </nav>
+  </div>
+</div>
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#atas" aria-label="Aeryn Salon">
+      <span class="brand-mark">A</span>
+      <span><b>AERYN SALON</b><small>HAIR &amp; BEAUTY STUDIO</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Menu utama">
+      <a href="#booking">Form Booking</a>
+      <a href="#layanan">Daftar Layanan</a>
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#lokasi">Lokasi &amp; Jam</a>
+      <a href="#faq">Tanya Jawab (FAQ)</a>
+    </nav>
+    <a class="btn btn-ungu btn-kecil" href="https://wa.me/6281316801311?text=Halo%20Admin%20Aeryn%20Salon%2C%20saya%20ingin%20konsultasi%20perawatan%20rambut%20dan%20reservasi." target="_blank" rel="noopener">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+      Chat Admin WA
+    </a>
+  </div>
+</header>
+
+<main id="atas">
+  <!-- ===== Hero ===== -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge">Dipercaya Pelanggan Limo, Depok</span>
+        <h1>Rambut Cantik &amp; Sehat, <span class="aksen">dengan Sentuhan Premium</span></h1>
+        <p class="lead">Rating <b>4,8 dari 1.149+ ulasan Google</b> — kepercayaan pelanggan adalah standar kami. Pilih treatment favoritmu, tentukan jadwal, dan konsultasikan kondisi rambutmu langsung dengan Stylist &amp; Admin AERYN SALON via WhatsApp.</p>
+        <div class="hero-cta">
+          <a class="btn btn-ungu" href="#booking">Reservasi &amp; Konsultasi
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-garis" href="https://wa.me/6281316801311?text=Halo%20Admin%20Aeryn%20Salon%2C%20saya%20ingin%20konsultasi%20perawatan%20rambut%20dan%20reservasi." target="_blank" rel="noopener">Chat WhatsApp</a>
+        </div>
+        <div class="trust">
+          <div class="stat"><b>4,8<span class="bintang"> ★</span></b><span>Rating Google</span></div>
+          <div class="stat"><b>1.149+</b><span>Ulasan Pelanggan</span></div>
+          <div class="stat"><b>70+</b><span>Pilihan Layanan</span></div>
+          <div class="stat"><b>7 Hari</b><span>Buka 09.00 – 19.00</span></div>
+        </div>
+      </div>
+      <div class="favorit" aria-label="Menu favorit pelanggan">
+        <div class="favorit-head">
+          <b>Menu Favorit</b>
+          <span class="chip-lokasi">Signature</span>
+        </div>
+        <div id="favoritList"></div>
+        <p class="favorit-note">Sentuh menu untuk memilih, lalu isi formulir booking di bawah.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Form booking ===== -->
+  <section class="bagian" id="booking">
+    <div class="wrap">
+      <div class="judul-tengah">
+        <span class="kicker">Booking &amp; Konsultasi WhatsApp Cepat</span>
+        <h2>Formulir Janji Temu &amp; Konsultasi Rambut</h2>
+        <p>Pilih layanan yang kamu minati dan tentukan rencana jadwal. Karena setiap rambut memiliki panjang dan kondisi yang berbeda, harga pasti dan ketersediaan slot akan dikonfirmasi langsung oleh Admin via WhatsApp.</p>
+      </div>
+
+      <div class="peringatan">
+        <b>Ketentuan Tarif Perawatan Salon:</b><br />
+        Di salon kecantikan, tarif perawatan (seperti <i>smoothing, keratin glass hair, pewarnaan/balayage, potong layer, creambath, perm</i>) sangat dipengaruhi oleh <b>panjang, ketebalan, dan kondisi kesehatan helai rambutmu</b>. Harga diestimasi stylist/admin sesuai panjang dan ketebalan rambut, konsultasi via WhatsApp <b>0813 1680 1311</b>.
+      </div>
+
+      <div class="langkah">
+        <div><span class="no">1</span><span><b>Pilih Layanan Diminati</b><small>Pilih minimal 1 treatment</small></span></div>
+        <div><span class="no">2</span><span><b>Pilih Jadwal &amp; Jam</b><small>Buka setiap hari 09.00 – 19.00</small></span></div>
+        <div><span class="no">3</span><span><b>Konsultasi &amp; Booking WA</b><small>Dicek &amp; dikonfirmasi admin salon</small></span></div>
+      </div>
+
+      <div class="booking-grid">
+        <div>
+          <div class="filter" id="filterKategori" role="group" aria-label="Filter kategori layanan"></div>
+          <div class="cari">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" id="cariLayanan" placeholder="Ketik nama treatment (misal: butterfly, creambath, keratin, catok, reflexy)..." aria-label="Cari layanan" />
+          </div>
+          <div class="kartu-grid" id="kartuGrid"></div>
+        </div>
+
+        <aside class="panel" id="panelBooking" aria-label="Rincian reservasi">
+          <h3>Rincian Reservasi</h3>
+          <p class="sub">Isi data di bawah, lalu kirim ke WhatsApp Admin Aeryn Salon.</p>
+
+          <label>Layanan Yang Kamu Pilih:</label>
+          <div class="terpilih-list" id="terpilihList"></div>
+
+          <label for="tanggal">Rencana Tanggal Kedatangan:</label>
+          <input type="date" id="tanggal" />
+
+          <label>Pilih Jam Booking (09.00 – 19.00 WIB):</label>
+          <div class="jam-grid" id="jamGrid"></div>
+
+          <label for="nama">Nama Pemesan (Wajib):</label>
+          <input type="text" id="nama" placeholder="Contoh: Kak Sari" autocomplete="name" />
+
+          <label for="nowa">Nomor WhatsApp Anda:</label>
+          <input type="tel" id="nowa" placeholder="Contoh: 0812xxxxxxx" autocomplete="tel" inputmode="tel" />
+
+          <label for="catatan">Kondisi Rambut &amp; Catatan Tambahan:</label>
+          <div class="catatan-chip" id="catatanChip"></div>
+          <textarea id="catatan" placeholder="Contoh: Rambut sebahu, tebal, pernah smoothing 6 bulan lalu..."></textarea>
+
+          <div class="info-kecil"><b>Konsultasi gratis.</b> Harga diestimasi stylist/admin sesuai panjang dan ketebalan rambut, konsultasi via WhatsApp <b>0813 1680 1311</b>.</div>
+
+          <div class="galat" id="galat" role="alert"></div>
+
+          <button type="button" class="btn btn-wa" id="kirimWA">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+            Kirim Booking via WhatsApp
+          </button>
+          <p style="margin:12px 0 0;color:var(--teks-lembut);font-size:.84rem">Seluruh booking appointment ditangani langsung oleh Admin AERYN SALON di WhatsApp resmi <b>0813 1680 1311</b> untuk memastikan slot dan estimasi biaya terbaik.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Buku menu ===== -->
+  <section class="bagian lembut" id="layanan">
+    <div class="wrap">
+      <div class="menu-banner">
+        <h2>Buku Menu &amp; Daftar Layanan</h2>
+        <p>Seluruh layanan di bawah tersedia di AERYN SALON. Biaya final ditentukan setelah pengecekan langsung kondisi rambut oleh stylist di salon atau via WhatsApp. Sentuh tombol + untuk menambahkan layanan ke formulir booking.</p>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Keunggulan ===== -->
+  <section class="bagian" id="keunggulan">
+    <div class="wrap">
+      <div class="judul-tengah">
+        <span class="kicker">Kenyamanan Pelanggan Adalah Prioritas</span>
+        <h2>Mengapa Memilih AERYN SALON?</h2>
+        <p>Kami selalu mengedepankan kualitas hasil, kebersihan alat, dan keramahan pelayanan.</p>
+      </div>
+      <div class="unggul-grid">
+        <div class="unggul">
+          <div class="ikon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v5l-4.5 9A2.4 2.4 0 0 0 7.6 20.5h8.8a2.4 2.4 0 0 0 2.1-3.5L14 8V3"/><path d="M7.5 14h9"/></svg></div>
+          <h3>Produk Original Terpercaya</h3>
+          <p>Menggunakan brand profesional ternama seperti Makarizo, L'Oréal Paris, Matrix, Olaplex, dan bahan herbal alami.</p>
+        </div>
+        <div class="unggul">
+          <div class="ikon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8L20 19M8.5 16.2L20 5"/></svg></div>
+          <h3>Stylist Telaten &amp; Ramah</h3>
+          <p>Stylist kami siap mendengarkan keinginanmu dan memberikan konsultasi potongan atau warna rambut yang pas dengan bentuk wajah.</p>
+        </div>
+        <div class="unggul">
+          <div class="ikon"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.9 2.6L22.5 18.5l-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9z"/></svg></div>
+          <h3>Tempat Bersih &amp; Nyaman</h3>
+          <p>Ruangan sejuk ber-AC, wangi aromaterapi relaksasi, alat steril, dan suasana tenang yang bikin betah berlama-lama.</p>
+        </div>
+        <div class="unggul">
+          <div class="ikon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg></div>
+          <h3>Konsultasi Gratis &amp; Transparan</h3>
+          <p>Harga diestimasi stylist/admin sesuai panjang dan ketebalan rambut, konsultasi via WhatsApp 0813 1680 1311.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Lokasi ===== -->
+  <section class="bagian lembut" id="lokasi">
+    <div class="wrap">
+      <div class="judul-tengah">
+        <span class="kicker">Kunjungi Salon Kami</span>
+        <h2>Lokasi Mudah Dijangkau di Limo, Depok</h2>
+      </div>
+      <div class="lokasi-grid">
+        <div class="lokasi-kartu">
+          <h3>Info Kunjungan</h3>
+          <div class="info-baris">
+            <span class="ikon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <span><b>Alamat Lengkap</b><span>Jl. Limo Raya No.39 (Tepat di Depan SPBU VIVO), Limo, Kota Depok, Jawa Barat 16515</span></span>
+          </div>
+          <div class="info-baris">
+            <span class="ikon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <span><b>Jam Operasional</b><span>Buka Setiap Hari (Senin – Minggu): 09.00 – 19.00 WIB</span></span>
+          </div>
+          <div class="info-baris">
+            <span class="ikon"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span>
+            <span><b>WhatsApp Reservasi</b><span>0813 1680 1311 (Fast Response)</span></span>
+          </div>
+          <div class="info-baris">
+            <span class="ikon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg></span>
+            <span><b>Metode Pembayaran</b><span>QRIS (GoPay, OVO, ShopeePay, Dana), Transfer Bank, dan Tunai (Cash)</span></span>
+          </div>
+        </div>
+        <div class="lokasi-cta">
+          <h3>Siap tampil lebih cantik hari ini?</h3>
+          <p>Konsultasikan dulu kondisi rambutmu secara gratis. Kirim foto rambut tampak belakang atau samping ke WhatsApp kami, admin dan stylist akan memberi estimasi biaya serta saran treatment terbaik sebelum kamu datang.</p>
+          <a class="btn btn-putih" href="https://www.google.com/maps?q=-6.367126,106.774953" target="_blank" rel="noopener">Buka Petunjuk Arah di Google Maps</a>
+          <a class="btn btn-wa" href="https://wa.me/6281316801311?text=Halo%20Admin%20Aeryn%20Salon%2C%20saya%20ingin%20konsultasi%20perawatan%20rambut%20dan%20reservasi." target="_blank" rel="noopener">Chat WhatsApp Sekarang</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="bagian" id="faq">
+    <div class="wrap">
+      <div class="judul-tengah">
+        <span class="kicker">Bantuan &amp; Informasi</span>
+        <h2>Pertanyaan yang Sering Diajukan</h2>
+        <p>Semua yang perlu kamu ketahui sebelum berkunjung ke AERYN SALON.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Kenapa harga treatment harus konsultasi dulu?</summary>
+          <p>Karena setiap rambut memiliki karakteristik yang berbeda-beda. Kebutuhan formula obat, produk pelindung, dan durasi pengerjaan (seperti pada <i>smoothing, keratin, coloring, balayage, perm</i>) sangat bergantung pada <b>panjang rambut, ketebalan, dan kondisi kesehatan helai rambutmu</b> (misal rambut virgin vs rambut pernah bleaching/catok rutin). Harga diestimasi setelah konsultasi via WhatsApp 0813 1680 1311.</p>
+        </details>
+        <details>
+          <summary>Bisa konsultasi lewat foto rambut?</summary>
+          <p>Bisa banget! Kamu dipersilakan mengirimkan foto rambut tampak belakang atau samping ke nomor WhatsApp resmi kami di <b>0813 1680 1311</b>. Admin dan stylist kami akan dengan senang hati memeriksa dan memberikan estimasi kisaran biaya serta saran treatment terbaik sebelum kamu datang.</p>
+        </details>
+        <details>
+          <summary>Harus booking dulu atau bisa langsung datang?</summary>
+          <p>Sangat kami sarankan untuk booking via WhatsApp terlebih dahulu agar kamu mendapatkan slot antrean pasti dan tidak perlu menunggu lama, terutama di jam sibuk atau akhir pekan. Namun, kami juga tetap melayani walk-in jika slot terapis masih tersedia.</p>
+        </details>
+        <details>
+          <summary>Berapa lama pengerjaan smoothing atau keratin?</summary>
+          <p>Treatment pelurusan seperti Smoothing atau Keratin Treatment umumnya memakan waktu sekitar 3 hingga 5 jam, tergantung panjang, volume ketebalan, dan kondisi tekstur rambut aslimu.</p>
+        </details>
+        <details>
+          <summary>Konsultasi di salon bayar atau gratis?</summary>
+          <p>Tentu boleh sekali dan konsultasi di AERYN SALON 100% gratis. Stylist kami akan memeriksa kondisi rambutmu terlebih dahulu apakah memerlukan bleaching, toning, atau tambahan Olaplex agar rambut tetap sehat kuat.</p>
+        </details>
+        <details>
+          <summary>Apakah gunting &amp; styling sudah termasuk keramas?</summary>
+          <p>Sesuai catatan resmi pada menu, sebagian besar tarif gunting &amp; styling adalah exclude hairwash. Harga diestimasi setelah konsultasi via WhatsApp 0813 1680 1311.</p>
+        </details>
+        <details>
+          <summary>Pembayaran bisa pakai apa saja?</summary>
+          <p>Kami menerima Tunai (Cash), Transfer Rekening Bank, dan scan QRIS (GoPay, OVO, Dana, LinkAja, ShopeePay, serta mobile banking semua bank).</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#atas" aria-label="Aeryn Salon">
+          <span class="brand-mark">A</span>
+          <span><b>AERYN SALON</b><small>HAIR &amp; BEAUTY STUDIO</small></span>
+        </a>
+        <p>Salon wanita modern di Limo, Depok. Haircut, balayage, smoothing, keratin, perawatan rambut, nail care, dan body spa dengan konsultasi gratis via WhatsApp.</p>
+      </div>
+      <div>
+        <h4>Kontak &amp; Sosial Media</h4>
+        <ul>
+          <li><a href="https://wa.me/6281316801311?text=Halo%20Admin%20Aeryn%20Salon%2C%20saya%20ingin%20konsultasi%20perawatan%20rambut%20dan%20reservasi." target="_blank" rel="noopener">WhatsApp: 0813 1680 1311</a></li>
+          <li><a href="https://www.instagram.com/aerynsalon" target="_blank" rel="noopener">Instagram: @aerynsalon</a></li>
+          <li><a href="https://www.youtube.com/@aerynsalondepok" target="_blank" rel="noopener">YouTube: @aerynsalondepok</a></li>
+          <li><a href="https://aerynsalon.my.id/">Website: aerynsalon.my.id</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kunjungi Kami</h4>
+        <ul>
+          <li>Jl. Limo Raya No.39 (Depan SPBU VIVO), Limo, Kota Depok 16515</li>
+          <li>Buka Setiap Hari: 09.00 – 19.00 WIB</li>
+          <li><a href="#booking">Form Booking</a></li>
+          <li><a href="#layanan">Daftar Layanan</a></li>
+          <li><a href="#faq">Tanya Jawab (FAQ)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bawah">
+      <span>© <span id="tahun"></span> AERYN SALON — Limo, Depok. Your Hair, Your Beauty, Your Confidence.</span>
+      <button type="button" class="unduh" id="unduhKode" title="Download file index.html website ini untuk di-upload ke GitHub">Download index.html untuk GitHub</button>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-melayang" href="https://wa.me/6281316801311?text=Halo%20Admin%20Aeryn%20Salon%2C%20saya%20ingin%20konsultasi%20perawatan%20rambut%20dan%20reservasi." target="_blank" rel="noopener" aria-label="Chat WhatsApp Aeryn Salon">
+  <svg width="29" height="29" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
+<div class="bar-mobile">
+  <div class="info"><span id="barJumlah">0 layanan dipilih</span><small>Buka hari ini 09.00 – 19.00 WIB</small></div>
+  <a class="btn btn-ungu btn-kecil" href="#panelBooking">Isi Data Booking</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var WA_ADMIN = "6281316801311";
+
+  /* ===== Data layanan: [kategori, nama, keterangan, label khusus] ===== */
+  var LAYANAN = [
+    ["Hair Cut & Styling","Children Bangs Trim","Rapikan poni anak agar rapi dan nyaman beraktivitas."],
+    ["Hair Cut & Styling","Curtain Bangs","Poni tirai kekinian membingkai wajah lebih tirus dan manis."],
+    ["Hair Cut & Styling","Kid's Haircut (Rata)","Gunting rambut anak model rata rapi & presisi."],
+    ["Hair Cut & Styling","Kid's Haircut Oval / Bob / Layer","Gunting model anak perempuan oval, bob imut, atau layer."],
+    ["Hair Cut & Styling","Women's Haircut (Rata / Oval)","Potongan rambut wanita model rata klasik atau oval cantik."],
+    ["Hair Cut & Styling","Hair Trimming","Rapikan ujung rambut bercabang agar sehat dan bertumbuh lebat."],
+    ["Hair Cut & Styling","Haircut Butterfly / French Layer","Potongan ber-layer bervolume ala selebgram yang anggun dan flowy.","Trending"],
+    ["Hair Cut & Styling","Hairwash","Keramas bersih tuntas dengan pijatan ringan menyegarkan kepala."],
+    ["Hair Cut & Styling","Catok (Short, Medium)","Styling catok lurus halus berkilau untuk rambut pendek hingga sedang."],
+    ["Hair Cut & Styling","Catok Long","Styling catok rapi & tahan seharian untuk rambut panjang."],
+    ["Hair Cut & Styling","Curly","Keriting gantung atau gelombang anggun untuk acara & photoshoot."],
+    ["Hair Cut & Styling","Blow In","Blow masuk ke dalam membuat tampilan rambut fresh dan rapi."],
+    ["Hair Cut & Styling","Blow Out / Variasi","Blow keluar bervolume untuk tampilan glamour dan mengembang natural."],
+
+    ["Hair Treatment","Creambath Tradisional (Alpukat/Ginseng/Lidah Buaya)","Perawatan herbal alami plus pijat leher & bahu yang menenangkan."],
+    ["Hair Treatment","Creambath Milk","Nutrisi susu melembutkan rambut kering dan kusam."],
+    ["Hair Treatment","Creambath MAKARIZO (Coklat/Berry/Vanilla/Mint)","Pijat leher + wangi buah/coklat mewah, favorit pelanggan.","Best Seller"],
+    ["Hair Treatment","Hairspa Anti Dandruff","Atasi ketombe dan gatal, kulit kepala bersih segar."],
+    ["Hair Treatment","Hairmask Deep Repair","Masker pekat memperbaiki rambut rusak akibat panas & kimia."],
+    ["Hair Treatment","Hairmask Color Lock","Mengunci warna rambut agar awet dan tetap berkilau."],
+    ["Hair Treatment","Hairspa L'OREAL Professional","Perawatan spa rambut premium standar salon profesional."],
+    ["Hair Treatment","Hairmask Keratin Booster","Injeksi keratin mikro mengembalikan kelenturan rambut elastis & lembut.","Best Seller"],
+    ["Hair Treatment","Hair Serum","Serum vitamin konsentrat tinggi pelindung kutikula rambut."],
+    ["Hair Treatment","Hair Tonic","Tonik penyegar akar merangsang pertumbuhan rambut baru."],
+    ["Hair Treatment","Hair Scrub Kulit Kepala","Eksfoliasi lembut angkat sisa minyak, debu, & residu hair styling."],
+
+    ["Smoothing & Keratin","Smoothing Matrix","Lurus natural dan rapi jatuh dengan teknologi Matrix Opti.Smooth."],
+    ["Smoothing & Keratin","Smoothing Diamond","Formula ekstra kilau bagai berlian, lembut saat disentuh."],
+    ["Smoothing & Keratin","Smoothing Collagen","Smoothing diperkaya kolagen agar rambut tetap kenyal dan tidak kaku.","Favorit"],
+    ["Smoothing & Keratin","Keratin Smoothing (Glass Hair)","Efek rambut kaca super lurus berkilau tanpa merusak kutikula asli.","Signature"],
+    ["Smoothing & Keratin","Keratin Filler","Mengisi celah rambut rapuh/berpori agar kembali tebal dan teratur."],
+    ["Smoothing & Keratin","Keratin Filler Therapy","Terapi intensif pemulihan rambut bercabang, kering, dan mengembang."],
+    ["Smoothing & Keratin","Keratin Treatment Deep","Perawatan keratin lengkap untuk kelembutan maksimal hingga berbulan-bulan."],
+
+    ["Hair Coloring","Hair Toning","Netralkan warna kuning/kusam dan segarkan kembali rona rambutmu."],
+    ["Hair Coloring","Peek A Boo / Hidden Color","Warna kontras tersembunyi di lapisan dalam, memukau saat rambut disibak."],
+    ["Hair Coloring","Highlight","Garis dimensi warna lembut, rambut tampak lebih bervolume."],
+    ["Hair Coloring","Bleaching","Pencerahan warna dasar rambut dengan formula pelindung."],
+    ["Hair Coloring","Balayage / Highlight Mix","Gradasi warna modern kekinian, halus tanpa garis patah.","Favorit"],
+    ["Hair Coloring","Full Head Fashion Color","Warna tren fashion menyeluruh: milk tea, ash blonde, dan lainnya."],
+    ["Hair Coloring","Basic Color","Pewarnaan satu warna menyeluruh atau menutup uban."],
+    ["Hair Coloring","Extra Olaplex","Perlindungan ikatan rambut saat proses kimia berlangsung."],
+    ["Hair Coloring","Extra Smartplex","Proteksi tambahan agar rambut tetap lembut setelah pewarnaan."],
+
+    ["Wave & Perm","Wave Permanent","Ikal permanen anggun natural ala artis Korea, mudah diatur sehari-hari."],
+    ["Wave & Perm","Down Perm","Luruskan rambut bagian samping/belakang yang sering jegrik/mekar."],
+
+    ["Make Up","Make Up","Riasan flawless tahan lama, glowing, dan menyesuaikan tema acara."],
+    ["Make Up","Hairdo","Sanggul modern, kepang artistik, atau updo anggun untuk pesta."],
+    ["Make Up","Styling","Penataan gaya rambut cepat dan stay sepanjang acara pentingmu."],
+    ["Make Up","Brow Shaping","Pembentukan alis rapi sesuai bentuk wajah."],
+
+    ["Nail Care","Manicure Express","Potong, bentuk kuku rapi, dan bersihkan kutikula secara cepat."],
+    ["Nail Care","Manicure Regular","Perawatan tangan & kuku menyeluruh dengan rendaman hangat dan vitamin."],
+    ["Nail Care","Manicure Spa (Scrub + Garam)","Sensasi spa garam aromaterapi & scrub halus untuk tangan lembut halus."],
+    ["Nail Care","Pedicure Regular","Bersihkan kuku kaki, hilangkan kulit mati telapak, bersih bersinar."],
+    ["Nail Care","Pedicure Spa (Scrub + Garam)","Relaksasi rendaman garam spa dan scrub kaki lembut bebas bau & pegal."],
+    ["Nail Care","Gel Polish","Cat kuku gel awet hingga berminggu-minggu, mengkilap tahan gores."],
+    ["Nail Care","Nail Art (Per Jari)","Kreasi seni lukis kuku elegan sesuai request kamu."],
+    ["Nail Care","Nail Remove","Pelepasan gel polish dengan aman tanpa merusak kuku asli."],
+
+    ["Face & Eye Care","Therapy Mata","Perawatan area mata agar segar dan rileks."],
+    ["Face & Eye Care","Cleansing, Face Scrub, Masker","Pembersihan wajah menyeluruh, eksfoliasi lembut, dan masker."],
+    ["Face & Eye Care","Extra Masker Vitamin C","Masker pencerah untuk kulit wajah glowing bercahaya."],
+    ["Face & Eye Care","Extra Masker Anti Aging","Masker perawatan untuk kulit tampak kencang dan awet muda."],
+    ["Face & Eye Care","Extra Eye Mask","Masker mata menenangkan untuk area mata yang lelah."],
+
+    ["Body Spa & Reflexy","Back Massage (Pijat Punggung)","Redakan pegal di punggung, bahu, dan pinggang setelah seharian bekerja."],
+    ["Body Spa & Reflexy","Kerik Tradisional","Terapi masuk angin tradisional yang ampuh dengan minyak hangat aroma terapi."],
+    ["Body Spa & Reflexy","Foot Spa","Rendam kaki air hangat, scrub rempah, dan pijatan ringan telapak kaki."],
+    ["Body Spa & Reflexy","Foot Spa Complete","Paket lengkap foot spa, scrub garam, masker kaki & pijat refleksi mendalam.","Paling Nyaman"],
+    ["Body Spa & Reflexy","Reflexy Kaki","Pijatan tepat pada titik syaraf kaki untuk lancarkan peredaran darah."],
+    ["Body Spa & Reflexy","Reflexy Full Body","Pijat relaksasi seluruh tubuh dari ujung kepala hingga kaki, bebas pegal.","Super Rileks"],
+    ["Body Spa & Reflexy","Body Scrub (Lulur)","Lulur scrub angkat daki kulit mati, kulit jadi cerah dan wangi semerbak."],
+    ["Body Spa & Reflexy","Body Mask","Baluran masker tubuh mengencangkan dan melembapkan kulit secara mendalam."],
+
+    ["Hair Extension","Extension (Per Helai)","Sambung rambut helai premium asli lembut dan menyatu sempurna."],
+    ["Hair Extension","Pasang Ring","Jasa pasang sambung rambut teknik ring rapi & nyaman."],
+    ["Hair Extension","Pasang Kepang","Pemasangan sambung teknik kepang kuat dan tahan lama."],
+    ["Hair Extension","Remove Extension","Pelepasan sambung rambut hati-hati tanpa merusak rambut asli."]
+  ];
+
+  var FAVORIT = [
+    ["Haircut Butterfly / French Layer","Layer bervolume natural & flowy"],
+    ["Balayage / Highlight Mix","Gradasi warna modern kekinian"],
+    ["Keratin Smoothing (Glass Hair)","Lurus berkilau tahan lama tanpa lepek"],
+    ["Creambath MAKARIZO (Coklat/Berry/Vanilla/Mint)","Pijat leher + wangi buah/coklat mewah"]
+  ];
+
+  var KATEGORI = ["Semua Layanan","Hair Cut & Styling","Hair Treatment","Smoothing & Keratin","Hair Coloring","Wave & Perm","Make Up","Nail Care","Face & Eye Care","Body Spa & Reflexy","Hair Extension"];
+
+  /* Kelompok buku menu: [judul, ikon, [[subjudul|null, [nama layanan...]], ...], catatan|null] */
+  function namaPerKategori(kat){
+    return LAYANAN.filter(function(l){return l[0]===kat;}).map(function(l){return l[1];});
+  }
+  var BUKU_MENU = [
+    ["HAIR (GUNTING & STYLING)","✂",[[null,namaPerKategori("Hair Cut & Styling")]],"Catatan: Untuk mendapatkan hasil optimal wajib wash + styling."],
+    ["HAIR TREATMENT (PERAWATAN)","✦",[[null,namaPerKategori("Hair Treatment")]],"Biaya disesuaikan untuk rambut tebal / extra long — konsultasi via WhatsApp 0813 1680 1311."],
+    ["HAIR COLORING (PEWARNAAN)","✦",[[null,namaPerKategori("Hair Coloring")]],null],
+    ["HAIR STRAIGHTENING (PELURUSAN)","✦",[[null,namaPerKategori("Smoothing & Keratin")]],null],
+    ["WAVE, MAKE UP & NAIL","✦",[["Wave Permanent",namaPerKategori("Wave & Perm")],["Make Up & Alis",namaPerKategori("Make Up")],["Nail Care",namaPerKategori("Nail Care")]],null],
+    ["EXTENSION, FACE & BODY SPA","✦",[["Hair Extension",namaPerKategori("Hair Extension")],["Face Spa & Masker",namaPerKategori("Face & Eye Care")],["Body Spa & Reflexy",namaPerKategori("Body Spa & Reflexy")]],null]
+  ];
+
+  var terpilih = {};          /* nama layanan -> true */
+  var kategoriAktif = "Semua Layanan";
+  var kataCari = "";
+  var jamTerpilih = "";
+
+  function el(id){ return document.getElementById(id); }
+  function esc(s){
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  function jumlahTerpilih(){ return Object.keys(terpilih).length; }
+
+  /* ===== Render menu favorit ===== */
+  function renderFavorit(){
+    el("favoritList").innerHTML = FAVORIT.map(function(f){
+      var aktif = terpilih[f[0]] ? " terpilih" : "";
+      return '<button type="button" class="favorit-item'+aktif+'" data-layanan="'+esc(f[0])+'">' +
+        "<b>"+esc(f[0])+"</b><small>"+esc(f[1])+"</small></button>";
+    }).join("");
+  }
+
+  /* ===== Render filter kategori ===== */
+  function renderFilter(){
+    el("filterKategori").innerHTML = KATEGORI.map(function(k){
+      return '<button type="button" data-kategori="'+esc(k)+'" class="'+(k===kategoriAktif?"aktif":"")+'">'+esc(k)+"</button>";
+    }).join("");
+  }
+
+  /* ===== Render kartu layanan ===== */
+  function renderKartu(){
+    var hasil = LAYANAN.filter(function(l){
+      var cocokKategori = kategoriAktif==="Semua Layanan" || l[0]===kategoriAktif;
+      var cocokCari = !kataCari || (l[1]+" "+l[0]+" "+l[2]).toLowerCase().indexOf(kataCari) !== -1;
+      return cocokKategori && cocokCari;
+    });
+    if(!hasil.length){
+      el("kartuGrid").innerHTML = '<div class="kosong">Layanan tidak ditemukan. Coba kata kunci lain, atau tanyakan langsung via WhatsApp <b>0813 1680 1311</b>.</div>';
+      return;
+    }
+    el("kartuGrid").innerHTML = hasil.map(function(l){
+      var aktif = terpilih[l[1]];
+      var label = l[3] ? ' <span class="tag tag-emas">'+esc(l[3])+"</span>" : "";
+      return '<article class="kartu'+(aktif?" terpilih":"")+'">' +
+        '<div class="kartu-atas"><span><span class="tag">'+esc(l[0])+"</span>"+label+'</span>' +
+        '<span class="centang" aria-hidden="true">'+(aktif?"✓":"")+"</span></div>" +
+        "<h3>"+esc(l[1])+"</h3><p>"+esc(l[2])+"</p>" +
+        '<button type="button" class="pilih-btn" data-layanan="'+esc(l[1])+'" aria-pressed="'+(aktif?"true":"false")+'">' +
+        (aktif ? "✓ Terpilih — sentuh untuk batal" : "+ Pilih Layanan") + "</button></article>";
+    }).join("");
+  }
+
+  /* ===== Render buku menu ===== */
+  function renderMenu(){
+    el("menuGrid").innerHTML = BUKU_MENU.map(function(grup){
+      var isi = grup[2].map(function(sub){
+        var judulSub = sub[0] ? "<h4>"+esc(sub[0])+"</h4>" : "";
+        var baris = sub[1].map(function(nama){
+          var aktif = terpilih[nama];
+          return '<div class="menu-baris"><span>'+esc(nama)+"</span>" +
+            '<button type="button" class="tambah'+(aktif?" terpilih":"")+'" data-layanan="'+esc(nama)+'" aria-label="'+(aktif?"Batalkan ":"Pilih ")+esc(nama)+'" aria-pressed="'+(aktif?"true":"false")+'">'+(aktif?"✓":"+")+"</button></div>";
+        }).join("");
+        return judulSub + baris;
+      }).join("");
+      var catatan = grup[3] ? '<div class="menu-catatan">'+esc(grup[3])+"</div>" : "";
+      return '<div class="menu-kartu"><h3>'+esc(grup[0])+'<span aria-hidden="true" style="color:var(--emas)">'+grup[1]+"</span></h3>"+isi+catatan+"</div>";
+    }).join("");
+  }
+
+  /* ===== Render daftar terpilih di panel ===== */
+  function renderTerpilih(){
+    var nama = Object.keys(terpilih);
+    el("terpilihList").innerHTML = nama.length
+      ? nama.map(function(n){
+          return '<span class="chip-terpilih">'+esc(n)+'<button type="button" data-hapus="'+esc(n)+'" aria-label="Hapus '+esc(n)+'">✕</button></span>';
+        }).join("")
+      : '<span class="belum">Belum ada layanan dipilih. Sentuh "+ Pilih Layanan" pada kartu di samping.</span>';
+    el("barJumlah").textContent = nama.length + " layanan dipilih";
+  }
+
+  function renderSemua(){
+    renderFavorit(); renderKartu(); renderMenu(); renderTerpilih();
+  }
+
+  function toggleLayanan(nama){
+    if(terpilih[nama]){ delete terpilih[nama]; } else { terpilih[nama] = true; }
+    sembunyikanGalat();
+    renderSemua();
+  }
+
+  /* Klik tombol pilih di mana pun (kartu, favorit, buku menu) */
+  document.addEventListener("click", function(e){
+    var btn = e.target.closest("[data-layanan]");
+    if(btn){ toggleLayanan(btn.getAttribute("data-layanan")); return; }
+    var hapus = e.target.closest("[data-hapus]");
+    if(hapus){ toggleLayanan(hapus.getAttribute("data-hapus")); return; }
+    var kat = e.target.closest("[data-kategori]");
+    if(kat){ kategoriAktif = kat.getAttribute("data-kategori"); renderFilter(); renderKartu(); }
+  });
+
+  el("cariLayanan").addEventListener("input", function(){
+    kataCari = this.value.trim().toLowerCase();
+    renderKartu();
+  });
+
+  /* ===== Pilihan jam 09.00–18.00 ===== */
+  var JAM = ["09.00","10.00","11.00","12.00","13.00","14.00","15.00","16.00","17.00","18.00"];
+  function renderJam(){
+    el("jamGrid").innerHTML = JAM.map(function(j){
+      return '<button type="button" data-jam="'+j+'" class="'+(j===jamTerpilih?"aktif":"")+'" aria-pressed="'+(j===jamTerpilih?"true":"false")+'">'+j+"</button>";
+    }).join("");
+  }
+  el("jamGrid").addEventListener("click", function(e){
+    var btn = e.target.closest("[data-jam]");
+    if(!btn) return;
+    jamTerpilih = btn.getAttribute("data-jam");
+    sembunyikanGalat();
+    renderJam();
+  });
+
+  /* ===== Chip catatan cepat ===== */
+  var CHIP_CATATAN = ["Rambut sebahu","Rambut panjang","Rambut tebal","Pernah bleaching","Pernah smoothing","Rambut kering/megar","Minta estimasi harga dulu"];
+  el("catatanChip").innerHTML = CHIP_CATATAN.map(function(c){
+    return '<button type="button" data-chip="'+esc(c)+'">'+esc(c)+"</button>";
+  }).join("");
+  el("catatanChip").addEventListener("click", function(e){
+    var btn = e.target.closest("[data-chip]");
+    if(!btn) return;
+    var kotak = el("catatan");
+    var teks = btn.getAttribute("data-chip");
+    if(kotak.value.indexOf(teks) === -1){
+      kotak.value = kotak.value ? kotak.value.replace(/[\s,]+$/,"") + ", " + teks.toLowerCase() : teks;
+    }
+    kotak.focus();
+  });
+
+  /* ===== Tanggal: minimal hari ini (WIB) ===== */
+  function tanggalJakarta(){
+    var bagian = new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jakarta",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+    return bagian; /* YYYY-MM-DD */
+  }
+  var inputTanggal = el("tanggal");
+  inputTanggal.min = tanggalJakarta();
+  inputTanggal.value = tanggalJakarta();
+
+  function formatTanggal(iso){
+    if(!iso) return "";
+    var p = iso.split("-");
+    var d = new Date(Date.UTC(+p[0], +p[1]-1, +p[2]));
+    return new Intl.DateTimeFormat("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(d);
+  }
+
+  /* ===== Status buka/tutup (WIB) ===== */
+  function perbaruiStatus(){
+    var jam = +new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Jakarta",hour:"2-digit",hour12:false}).format(new Date());
+    var buka = jam >= 9 && jam < 19;
+    el("statusDot").className = "dot" + (buka ? "" : " tutup");
+    el("statusTeks").textContent = buka
+      ? "Buka Sekarang • Tutup jam 19.00 WIB"
+      : "Sedang Tutup • Buka jam 09.00 WIB";
+  }
+  perbaruiStatus();
+  setInterval(perbaruiStatus, 60000);
+
+  /* ===== Kirim booking ke WhatsApp ===== */
+  function tampilGalat(pesan){
+    var g = el("galat");
+    g.textContent = pesan;
+    g.className = "galat tampil";
+    g.scrollIntoView({behavior:"smooth", block:"center"});
+  }
+  function sembunyikanGalat(){
+    el("galat").className = "galat";
+  }
+
+  el("kirimWA").addEventListener("click", function(){
+    var namaLayanan = Object.keys(terpilih);
+    var nama = el("nama").value.trim();
+    var nowa = el("nowa").value.trim();
+    var catatan = el("catatan").value.trim();
+    var tanggal = inputTanggal.value;
+
+    if(!namaLayanan.length){
+      tampilGalat("Pilih minimal 1 layanan dulu ya, sentuh tombol \"+ Pilih Layanan\" pada kartu layanan.");
+      el("booking").scrollIntoView({behavior:"smooth"});
+      return;
+    }
+    if(!nama){
+      tampilGalat("Nama pemesan wajib diisi agar admin mudah menyapa dan mencatat reservasi kamu.");
+      el("nama").focus();
+      return;
+    }
+    sembunyikanGalat();
+
+    var baris = [];
+    baris.push("Halo Admin AERYN SALON, saya ingin booking & konsultasi.");
+    baris.push("");
+    baris.push("Nama: " + nama);
+    if(nowa) baris.push("No. WhatsApp saya: " + nowa);
+    baris.push("Layanan yang dipilih:");
+    namaLayanan.forEach(function(n, i){ baris.push((i+1) + ". " + n); });
+    if(tanggal) baris.push("Rencana tanggal: " + formatTanggal(tanggal));
+    if(jamTerpilih) baris.push("Rencana jam: " + jamTerpilih + " WIB");
+    if(catatan) baris.push("Kondisi rambut/catatan: " + catatan);
+    baris.push("");
+    baris.push("Mohon info ketersediaan slot dan estimasi biayanya. Terima kasih.");
+
+    var url = "https://wa.me/" + WA_ADMIN + "?text=" + encodeURIComponent(baris.join("\n"));
+    window.open(url, "_blank", "noopener");
+  });
+
+  /* ===== Download file index.html ini (untuk upload ke GitHub) ===== */
+  el("unduhKode").addEventListener("click", function(){
+    var isi = "<!doctype html>\n" + document.documentElement.outerHTML;
+    var blob = new Blob([isi], {type:"text/html;charset=utf-8"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "index.html";
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function(){
+      URL.revokeObjectURL(a.href);
+      a.remove();
+    }, 800);
+  });
+
+  el("tahun").textContent = new Date().getFullYear();
+
+  renderFilter();
+  renderJam();
+  renderSemua();
+})();
+</script>
+</body>
+</html>
